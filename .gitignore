@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 构建产物
+build/
+dist/
+*.spec
+
+# PyInstaller 打包输出
+app/
+
+# 数据集（体积大，不纳入 git；训练前自行下载，见 README）
+数据集/
+ficial_expression/
+*.zip
+
+# 封面图（用于 B 站发布，不纳入 git；本地保留）
+assets/
+
+# 训练中间产物
+*.pdparams.tmp
+checkpoints/
+runs/
