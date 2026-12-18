@@ -1,5 +1,9 @@
 # 人脸情绪识别系统（AI Facial Emotion Recognition）
 
+<p align="center">
+  <img src="assets/cover-16x9.png" alt="人脸情绪识别系统封面" width="85%">
+</p>
+
 基于 **PaddlePaddle** 深度学习框架构建的人脸情绪识别桌面应用：上传一张人脸照片，自动识别 **7 类情绪**，给出情绪概率分布与 AI 心理建议，并支持导出识别报告。
 
 > 本仓库为「项目对比研究」成果：在同一数据集上分别搭建经典 **LeNet-5** 与 **增强 ResNet**（残差块 + 空间注意力）两种网络，训练、验证、测试并对比识别准确率；最终基于更优的增强 ResNet 开发了本可视化交互程序。
@@ -25,6 +29,25 @@
 | 😐 中性 | 保持稳定的节奏。 |
 | 😢 伤心 | 给自己一点时间恢复。 |
 | 😲 惊讶 | 记录这份特别的感受。 |
+
+### 界面预览
+
+使用流程：启动程序 → 选择人脸照片 → 自动识别情绪，给出 7 类概率分布与 AI 心理建议。
+
+<p align="center">
+  <img src="assets/app-wait.png" alt="① 程序启动界面" width="80%">
+  <br><sub>① 启动程序，等待选择图片</sub>
+</p>
+
+<p align="center">
+  <img src="assets/app-happy.png" alt="② 识别为开心 100%" width="80%">
+  <br><sub>② 识别结果：开心 100.00%（7 类概率分布 + AI 建议）</sub>
+</p>
+
+<p align="center">
+  <img src="assets/app-surp.png" alt="③ 识别为惊讶 100%" width="80%">
+  <br><sub>③ 另一张人脸：识别为惊讶 100.00%</sub>
+</p>
 
 ---
 
